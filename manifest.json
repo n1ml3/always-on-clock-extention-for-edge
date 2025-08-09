@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Always On Clock",
+  "version": "1.0",
+  "description": "Hiển thị giờ & ngày luôn trên mọi trang (tùy chỉnh màu, vị trí, font, kích thước...).",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "css": ["style.css"],
+      "js": ["script.js"]
+    }
+  ]
+}
